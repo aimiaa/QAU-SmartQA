@@ -546,6 +546,7 @@ public class ChatConversationServiceImpl implements ChatConversationService {
             source.setMessageId(messageId);
             source.setKnowledgeBaseId(m.getKnowledgeBaseId());
             source.setDocumentId(m.getDocumentId());
+//            source.setDocumentId(m.getDocumentId());
             source.setChunkId(m.getId());
             source.setSourceTitle(m.getDocumentTitle() != null ? m.getDocumentTitle() : m.getFileName());
             source.setSourceExcerpt(truncate(m.getContent()));
